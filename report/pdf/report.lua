@@ -12,7 +12,7 @@
 -- Grids: a div such as ::: {.grid columns=2} ::: lays its figures out side by side, `columns` to a row.
 -- Landscape: a div such as ::: landscape ::: gets a page of its own turned sideways.
 
-local REPOSITORY = 'https://github.com/you/your-repo/blob/main/'
+local REPOSITORY = 'https://github.com/sanjuD1603/research-method/blob/master/'
 
 local function directory(path)
   return path:match('^(.*)/[^/]*$') or '.'
